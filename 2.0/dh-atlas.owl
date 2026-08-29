@@ -28,7 +28,7 @@ Built upon a Schema.org backbone, the ATLAS Ontology incorporates both general-p
         <dc:rights rdf:resource="https://w3id.org/italia/controlled-vocabulary/licences/B11_CCBYNC40"/>
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-08-06</terms:modified>
         <rdfs:label>The ATLAS Ontology</rdfs:label>
-        <owl:priorVersion rdf:resource="https://w3id.org/dh-atlas/"/>
+        <owl:priorVersion rdf:resource="http://www.w3id.org/dh-atlas/1.0"/>
         <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.0</owl:versionInfo>
     </owl:Ontology>
     
@@ -634,10 +634,10 @@ Written works such as books may sometimes have precise temporal coverage too, e.
     
 
 
-    <!-- https://www.w3id.org/dh-atlas/methodology -->
+    <!-- https://w3id.org/dh-atlas/methodology -->
 
 
-    <owl:ObjectProperty rdf:about="https://www.w3id.org/dh-atlas/methodology">
+    <owl:ObjectProperty rdf:about="https://w3id.org/dh-atlas/methodology">
         <rdfs:domain rdf:resource="https://schema.org/Dataset"/>
         <dc:description xml:lang="en">Usage note: values from external vocabularies and defined terms should be preferred. ATLAS recommends using terms from the [TaDiRAH taxonomy](https://vocabs.dariah.eu/tadirah/).</dc:description>
         <rdfs:comment xml:lang="en">Research activities performed to realize the research product. </rdfs:comment>
